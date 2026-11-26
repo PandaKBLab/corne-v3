@@ -4,6 +4,10 @@ Corne Cherry V3 reference: https://github.com/foostan/crkbd/tree/main/docs/corne
 
 The shared PDF reproduces the Corne reference circuit and adds a PandaKB V2 display-header page.
 
+The switch plate DXFs are exported from foostan's Corne Cherry v3.0.1 top plate. The right DXF mirrors the left outline, switch openings and drill holes.
+Source: https://github.com/foostan/crkbd/blob/corne-cherry-v3.0.1/plates/pcb/top/corne-top-plate.kicad_pcb
+License: plates/LICENSE
+
 Upstream license texts
 CC BY 4.0: https://github.com/foostan/crkbd/blob/main/LICENSE_CC
 MIT: https://github.com/foostan/crkbd/blob/main/LICENSE_MIT

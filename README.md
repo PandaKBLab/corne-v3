@@ -9,7 +9,17 @@ A 42-key split keyboard based on [foostan’s Corne](https://github.com/foostan/
 | MX | [Corne-V3-MX-V2-left STEP](hardware/mx/corne-v3-mx-v2-left-pcb.step) | [Corne-V3-MX-V2-right STEP](hardware/mx/corne-v3-mx-v2-right-pcb.step) |
 | Choc | [CorneV3-CHOC-V2-left STEP](hardware/choc/corne-v3-choc-v2-left-pcb.step) | [CorneV3-CHOC-V2-right STEP](hardware/choc/corne-v3-choc-v2-right-pcb.step) |
 
-The STEP files contain bare-board mechanical geometry and drill holes. Exported geometry excludes signal traces, silkscreen and component models. Switch plate drawings for both variants are pending fit verification.
+The STEP files contain bare-board mechanical geometry and drill holes. Exported geometry excludes signal traces, silkscreen and component models.
+
+### Switch plates
+
+MX V2 and Choc V2 share the original Corne V3 3×6 switch plate layout. The 1:1 DXFs are in millimetres and preserve the original 14 × 14 mm switch openings and five mounting holes per half. The right plate is the mirror of the left.
+
+| Left plate | Right plate |
+| --- | --- |
+| [Download left DXF](hardware/plates/corne-v3-plate-left.dxf) | [Download right DXF](hardware/plates/corne-v3-plate-right.dxf) |
+
+[Original switch plate by foostan](https://github.com/foostan/crkbd/blob/corne-cherry-v3.0.1/plates/pcb/top/corne-top-plate.kicad_pcb)
 
 ## Shared schematic and nice!view
 
